@@ -79,7 +79,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'My Girlfriend is Curious 2.0',
-		imgUrl: logo('mgicLogo.png'),
+		imgUrl: logo('mgicLogo.svg'),
 		background: '#191414',
 		projectUrl: 'https://nickesc.github.io/My-Girlfriend-is-Curious',
 		sourceUrl: 'https://github.com/nickesc/My-Girlfriend-is-Curious',
@@ -91,7 +91,7 @@ export const projects: Project[] = [
 	},
 	{
 		name: 'modpack-lock',
-		imgUrl: logo('modpackLock.png'),
+		imgUrl: logo('modpackLock.svg'),
 		background: '#363e3f',
 		projectUrl: 'https://www.npmjs.com/package/modpack-lock',
 		sourceUrl: 'https://github.com/nickesc/modpack-lock',
@@ -105,7 +105,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'More JourneyMap Waypoints',
-		imgUrl: logo('moreJourneyMapWaypoints.png'),
+		imgUrl: logo('moreJourneyMapWaypoints.svg'),
 		background: '#0f0f0f',
 		projectUrl: 'https://modrinth.com/project/more-journeymap-waypoints',
 		sourceUrl: 'https://github.com/nickesc/More-JourneyMap-Waypoints',
@@ -117,7 +117,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Pokémon GSC Clock Password Generator',
-		imgUrl: logo('gscClockUtil.png'),
+		imgUrl: logo('gscClockUtil.svg'),
 		background: '#232323',
 		projectUrl: 'https://gsc-clock-util.batcomputer.xyz',
 		sourceUrl: 'https://github.com/nickesc/gsc-clock-util',
@@ -129,7 +129,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Pokémon Team Analyzer',
-		imgUrl: logo('pokemonAnalysis.png'),
+		imgUrl: logo('pokemonAnalysis.svg'),
 		background: '#232323',
 		projectUrl: 'https://pokemon-analysis.batcomputer.xyz',
 		sourceUrl: 'https://github.com/nickesc/pokemon-analysis',
@@ -141,7 +141,7 @@ export const projects: Project[] = [
 
 	{
 		name: '4ajs',
-		imgUrl: logo('4ajs.png'),
+		imgUrl: logo('4ajs.svg'),
 		background: '#80cfff',
 		projectUrl: 'https://github.com/nickesc/4ajs',
 		sourceUrl: 'https://github.com/nickesc/4ajs',
@@ -153,7 +153,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'animwebp',
-		imgUrl: logo('animwebp.png'),
+		imgUrl: logo('animwebp.svg'),
 		background: '#f9f9f9',
 		projectUrl: 'https://www.npmjs.com/package/animwebp',
 		sourceUrl: 'https://github.com/nickesc/animwebp',
@@ -165,7 +165,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'input-terminal',
-		imgUrl: logo('inputTerminal.png'),
+		imgUrl: logo('inputTerminal.svg'),
 		background: '#0c0c0c',
 		projectUrl: 'https://www.npmjs.com/package/input-terminal',
 		sourceUrl: 'https://github.com/nickesc/input-terminal',
@@ -178,7 +178,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Steploop',
-		imgUrl: logo('steploop.png'),
+		imgUrl: logo('steploop.svg'),
 		background: '#fb3448',
 		projectUrl: 'https://www.npmjs.com/package/steploop',
 		sourceUrl: 'https://github.com/nickesc/steploop',
@@ -203,7 +203,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'QR-Baker',
-		imgUrl: logo('qrBaker.png'),
+		imgUrl: logo('qrBaker.svg'),
 		background: '#46465b',
 		projectUrl: 'https://nickesc.github.io/qr-baker/',
 		sourceUrl: 'https://github.com/nickesc/qr-baker',
@@ -215,7 +215,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Keyboard Layouts',
-		imgUrl: logo('keyboardLayouts.png'),
+		imgUrl: logo('keyboardLayouts.svg'),
 		background: '#fff',
 		projectUrl: 'https://github.com/nickesc/KeyboardLayouts/blob/main/README.md',
 		sourceUrl: 'https://github.com/nickesc/keyboardLayouts',
@@ -227,7 +227,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'White Background Enforcer',
-		imgUrl: logo('wbge.png'),
+		imgUrl: logo('wbge.svg'),
 		background: '#2B2B2B',
 		projectUrl: 'https://addons.mozilla.org/en-US/firefox/addon/wbge/',
 		sourceUrl: 'https://github.com/nickesc/white-background-enforcer',
@@ -240,7 +240,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Controller Mapping Templates',
-		imgUrl: logo('controllerMappingTemplates.png'),
+		imgUrl: logo('controllerMappingTemplates.svg'),
 		background: '#FFFFFF',
 		projectUrl: 'https://nickesc.itch.io/controller-mapping-templates',
 		sourceUrl: 'https://github.com/nickesc/controller-mapping-templates',
@@ -252,7 +252,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Client-Enhanced',
-		imgUrl: logo('clientEnhanced.png'),
+		imgUrl: logo('clientEnhanced.svg'),
 		background: '#76D676',
 		projectUrl: 'https://github.com/nickesc/client-enhanced/releases',
 		sourceUrl: 'https://github.com/nickesc/client-enhanced',
@@ -265,7 +265,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'deltaskin-template',
-		imgUrl: logo('deltaskinTemplate.png'),
+		imgUrl: logo('deltaskinTemplate.svg'),
 		background: '#9636EB',
 		projectUrl: 'https://github.com/nickesc/deltaskin-template',
 		sourceUrl: 'https://github.com/nickesc/deltaskin-template',
@@ -278,7 +278,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'tempChecker',
-		imgUrl: logo('tempCheckerLogo.png'),
+		imgUrl: logo('tempCheckerLogo.svg'),
 		background: '#111111',
 		projectUrl: 'https://io.adafruit.com/nickesc/dashboards/room-environment',
 		sourceUrl: 'https://github.com/nickesc/tempChecker',
@@ -292,7 +292,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'loggedmessage',
-		imgUrl: logo('loggedmessageLogo.png'),
+		imgUrl: logo('loggedmessageLogo.svg'),
 		background: '#CECECE',
 		projectUrl: 'https://www.npmjs.com/package/loggedmessage',
 		sourceUrl: 'https://github.com/nickesc/loggedmessage',
@@ -305,7 +305,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Starfish',
-		imgUrl: logo('starfishLogo.png'),
+		imgUrl: logo('starfishLogo.svg'),
 		background: '#92D0DD',
 		projectUrl: 'https://nickesc.itch.io/starfish',
 		sourceUrl: 'https://github.com/nickesc/projectStarfish',
@@ -319,7 +319,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'The BumbleBee',
-		imgUrl: logo('bumblebeeLogo.png'),
+		imgUrl: logo('bumblebeeLogo.svg'),
 		background: '#152C49',
 		projectUrl: 'https://nickesc.github.io/BumbleBee',
 		sourceUrl: 'https://github.com/nickesc/bumblebee',
@@ -333,7 +333,7 @@ export const projects: Project[] = [
 
 	{
 		name: '.dotfiles',
-		imgUrl: logo('dotfilesLogo.png'),
+		imgUrl: logo('dotfilesLogo.svg'),
 		background: '#28704F',
 		projectUrl: 'https://github.com/nickesc/.dotfiles',
 		sourceUrl: 'https://github.com/nickesc/.dotfiles',
@@ -346,7 +346,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'note',
-		imgUrl: logo('noteLogo.png'),
+		imgUrl: logo('noteLogo.svg'),
 		background: '#232323',
 		projectUrl: 'https://github.com/nickesc/.dotfiles/blob/main/scripts/note',
 		sourceUrl: 'https://github.com/nickesc/.dotfiles/blob/main/scripts/note',
@@ -360,7 +360,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'VSCode Paradise',
-		imgUrl: logo('paradiseLogo.png'),
+		imgUrl: logo('paradiseLogo.svg'),
 		background: '#151515',
 		projectUrl:
 			'https://marketplace.visualstudio.com/items?itemName=nickesc.vscode-paradise-nickesc',
@@ -374,7 +374,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'ScaredyBot',
-		imgUrl: logo('scaredyBotLogo.png'),
+		imgUrl: logo('scaredyBotLogo.svg'),
 		background: '#29485d',
 		projectUrl: 'https://nickesc.github.io/scaredyBot/',
 		sourceUrl: 'https://github.com/nickesc/scaredyBot',
@@ -387,7 +387,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Gmail Explorer',
-		imgUrl: logo('gmailExplorerLogo.png'),
+		imgUrl: logo('gmailExplorerLogo.svg'),
 		background: '#e0dfea',
 		projectUrl: 'https://github.com/nickesc/GmailExplorer',
 		sourceUrl: 'https://github.com/nickesc/GmailExplorer',
@@ -401,7 +401,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'My Girlfriend is Curious',
-		imgUrl: logo('mgicLogo.png'),
+		imgUrl: logo('mgicLogo.svg'),
 		background: '#191414',
 		projectUrl: 'https://nickesc.github.io/My-Girlfriend-is-Curious',
 		sourceUrl: 'https://github.com/nickesc/My-Girlfriend-is-Curious',
@@ -415,7 +415,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Logos',
-		imgUrl: logo('logosLogo.png'),
+		imgUrl: logo('logosLogo.svg'),
 		background: '#EF5252',
 		projectUrl: 'https://nickesc.github.io/N.-Escobar-Media-Branding/Logos/logos.html',
 		sourceUrl: 'https://github.com/nickesc/N.-Escobar-Media-Branding/tree/main/Logos',
@@ -429,7 +429,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Branches',
-		imgUrl: logo('branchesLogo.png'),
+		imgUrl: logo('branchesLogo.svg'),
 		background: '#e0e0e0',
 		projectUrl: 'https://github.com/nickesc/BranchesGame',
 		sourceUrl: 'https://github.com/nickesc/BranchesGame',
@@ -442,7 +442,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Branches Script',
-		imgUrl: logo('branchesScriptLogo.png'),
+		imgUrl: logo('branchesScriptLogo.svg'),
 		background: '#e0e0e0',
 		projectUrl: 'https://nickesc.github.io/Branches-Script/',
 		sourceUrl: 'https://github.com/nickesc/Branches-Script/',
@@ -456,7 +456,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Homebaked Pi: Arithmetic',
-		imgUrl: logo('hbPiALogo.png'),
+		imgUrl: logo('hbPiALogo.svg'),
 		background: '#000000',
 		projectUrl: 'https://github.com/nickesc/HomebakedPiArithmetic',
 		sourceUrl: 'https://github.com/nickesc/HomebakedPiArithmetic',
@@ -468,7 +468,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Steam Tools API',
-		imgUrl: logo('steamToolsApiLogo.png'),
+		imgUrl: logo('steamToolsApiLogo.svg'),
 		background: '#1B2838',
 		projectUrl: 'https://steam-tools-nickesc.herokuapp.com/',
 		sourceUrl: 'https://github.com/nickesc/SteamToolsAPI',
@@ -482,7 +482,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Wildlife',
-		imgUrl: logo('wildlifeLogo.png'),
+		imgUrl: logo('wildlifeLogo.svg'),
 		background: '#2D417C',
 		projectUrl: 'https://nickesc.github.io/Wildlife/',
 		sourceUrl: 'https://github.com/nickesc/Wildlife',
@@ -495,7 +495,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Lice License Templates',
-		imgUrl: logo('lltLogo.png'),
+		imgUrl: logo('lltLogo.svg'),
 		background: '#C1A4DD',
 		projectUrl: 'https://github.com/nickesc/N.-Escobar-Media-Branding/blob/main/license-info.md',
 		sourceUrl: 'https://github.com/nickesc/license-templates',
@@ -508,7 +508,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'In Our Backyard',
-		imgUrl: logo('iobLogo.png'),
+		imgUrl: logo('iobLogo.svg'),
 		background: '#142d14',
 		projectUrl: 'https://github.com/nickesc/In-Our-Backyard',
 		sourceUrl: 'https://github.com/nickesc/In-Our-Backyard',
@@ -522,7 +522,7 @@ export const projects: Project[] = [
 
 	{
 		name: 'Valor',
-		imgUrl: logo('valorLogo.png'),
+		imgUrl: logo('valorLogo.svg'),
 		background: '#7C5745',
 		projectUrl: '#',
 		description:

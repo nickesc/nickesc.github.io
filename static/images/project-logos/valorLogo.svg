@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="uuid-5f646fb3-7dd0-416f-93a7-df11389002a0" data-name="This was a triumph. 
+Iʼm making a note here: HUGE SUCCESS." xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <defs>
+    <style>
+      .uuid-669959dd-0f83-431f-8c54-0966e0478044 {
+        fill: #bca237;
+      }
+
+      .uuid-4be5f555-bd0e-499c-8ca9-322005556799 {
+        fill: #3c3c3c;
+      }
+
+      .uuid-cb470728-9900-453d-9e89-fc4cf40cd75f {
+        fill: #7c5745;
+      }
+
+      .uuid-a0059a1f-bfde-41ea-aab9-7c382e539c1e {
+        fill: #a0a0a0;
+      }
+
+      .uuid-71811989-0d75-41ae-b62a-cbc964dbbb17 {
+        fill: #b7b7b7;
+      }
+    </style>
+  </defs>
+  <g id="uuid-716b9379-53fa-46e8-9ddd-e7dffd8628e4" data-name="Valor">
+    <rect class="uuid-cb470728-9900-453d-9e89-fc4cf40cd75f" width="1000" height="1000"/>
+    <g>
+      <path class="uuid-669959dd-0f83-431f-8c54-0966e0478044" d="M417.323,685.875L273.023,141.436h130.26l63.961,276.899,31.98,156.78h6.24l32.76-156.78,64.74-276.899h124.019l-144.299,544.439H417.323Z"/>
+      <g>
+        <polyline class="uuid-a0059a1f-bfde-41ea-aab9-7c382e539c1e" points="778.166 788.642 778.166 880.151 957.625 788.642"/>
+        <rect class="uuid-a0059a1f-bfde-41ea-aab9-7c382e539c1e" x="259.103" y="788.642" width="519.063" height="91.509"/>
+        <rect class="uuid-4be5f555-bd0e-499c-8ca9-322005556799" x="235.167" y="768.269" width="23.935" height="132.256"/>
+        <path class="uuid-4be5f555-bd0e-499c-8ca9-322005556799" d="M52.989,803.519h182.178v61.756H64.851c-12.405,0-22.476-10.071-22.476-22.476v-28.666C42.375,808.275,47.131,803.519,52.989,803.519Z"/>
+        <polygon class="uuid-71811989-0d75-41ae-b62a-cbc964dbbb17" points="857.292 788.642 777.672 844.756 259.103 844.756 259.103 788.642 857.292 788.642"/>
+      </g>
+    </g>
+  </g>
+</svg>
