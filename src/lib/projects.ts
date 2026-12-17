@@ -193,7 +193,8 @@ export const projects: Project[] = [
 		name: 'No More AI Search',
 		imgUrl: logo('noMoreAiSearch.svg'),
 		background: '#0f0f0f',
-		projectUrl: 'https://github.com/nickesc/no-more-ai-search',
+		projectUrl:
+			'https://chromewebstore.google.com/detail/no-more-ai-search/hhbcbmpgiidebgicafkjgehgkclfpopc',
 		sourceUrl: 'https://github.com/nickesc/no-more-ai-search',
 		description: 'Remove the AI Mode button and AI Overview from Google Search results.',
 		year: 2025,
