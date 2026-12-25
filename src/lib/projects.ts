@@ -415,17 +415,14 @@ export const projects: Project[] = [
 	},
 
 	{
-		name: 'Logos',
-		imgUrl: logo('logosLogo.svg'),
+		name: 'Branding Guide',
+		imgUrl: logo('brandingGuideLogo.svg'),
 		background: '#EF5252',
-		projectUrl: 'https://nickesc.github.io/N.-Escobar-Media-Branding/Logos/logos.html',
-		sourceUrl: 'https://github.com/nickesc/N.-Escobar-Media-Branding/tree/main/Logos',
-		description:
-			'A reference for my different logos. Provides image links, HTML tags and color codes useful when making other projects to keep branding consistent',
+		projectUrl: 'https://branding.nickesc.io',
+		description: 'A full branding reference for nickesc and N. Escobar Media.',
 		year: 2022,
 		categories: ['art', 'code'],
-		tech: ['HTML', 'CSS', 'Illustrator'],
-		archived: true
+		tech: ['HTML', 'CSS', 'Illustrator']
 	},
 
 	{
